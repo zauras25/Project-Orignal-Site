@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Accessible Interactive Photo Gallery</h1>
+
+    <div id="gallery">
+        <figure>
+            <img src="images/image1.jpg" alt="Sunset over the mountains">
+            <figcaption>Sunset over the mountains</figcaption>
+        </figure>
+        <figure>
+            <img src="images/image2.jpg" alt="Forest path in autumn">
+            <figcaption>Forest path in autumn</figcaption>
+        </figure>
+        <figure>
+            <img src="images/image3.jpg" alt="City skyline at night">
+            <figcaption>City skyline at night</figcaption>
+        </figure>
+        <figure>
+            <img src="images/image4.jpg" alt="Ocean waves hitting rocks">
+            <figcaption>Ocean waves hitting rocks</figcaption>
+        </figure>
+        <figure>
+            <img src="images/image5.jpg" alt="Desert landscape with sand dunes">
+            <figcaption>Desert landscape with sand dunes</figcaption>
+        </figure>
+        <figure>
+            <img src="images/image6.jpg" alt="Snowy mountain peak">
+            <figcaption>Snowy mountain peak</figcaption>
+        </figure>
+    </div>
+
+    <!-- Zoom overlay -->
+    <div id="zoomOverlay" class="hidden">
+        <span id="closeZoom">&times;</span>
+        <div id="zoomContent">
+            <img id="zoomedImage" src="" alt="">
+            <figcaption id="zoomCaption"></figcaption>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
